@@ -1,0 +1,50 @@
+semen|SCG Semen Serbaguna PCC 40 Kg|Semen Portland Composite Cement untuk pekerjaan konstruksi umum seperti pemasangan bata, plesteran, dan pekerjaan beton.|61050
+semen|SCG Semen Instan 40 Kg|Mortar perekat bata ringan berbahan semen dan pasir silika dengan daya rekat tinggi untuk pemasangan dinding interior maupun eksterior.|83250
+semen|AM Plaster Perekat Bata AM 82|Mortar instan dua fungsi untuk pemasangan bata dan pekerjaan plesteran dinding dengan hasil lebih praktis.|83900
+semen|Mortar Plesteran MU-100 40 Kg|Mortar instan untuk pekerjaan plesteran dinding interior dan eksterior dengan hasil permukaan lebih halus dan padat.|85700
+semen|Sika Semen Instan Chapdur 25 Kg|Semen instan untuk pekerjaan pengerasan dan pelapisan permukaan lantai beton agar lebih kuat dan tahan terhadap penggunaan.|88500
+semen|Mortar Semen Plesteran MU-301 40 Kg|Mortar instan untuk pemasangan bata merah dan bata ringan serta plesteran dinding dengan ketebalan aplikasi sekitar 10 mm.|80400
+semen|AM Semen Acian 86 40 Kg|Semen acian berwarna abu-abu untuk pekerjaan penyelesaian permukaan dinding sebelum tahap pengecatan.|140900
+semen|Mortar Semen Acian MU-200 40 Kg|Mortar acian untuk permukaan plesteran dan beton pada area interior maupun eksterior dengan hasil akhir halus.|123599
+semen|Mortar Perekat Keramik MU-460 25 Kg|Mortar perekat khusus untuk pemasangan keramik pada pekerjaan lantai maupun dinding dengan daya rekat yang kuat.|400400
+semen|Mortar Max Granit MM400 25 Kg|Mortar perekat untuk pemasangan ubin granit, keramik, dan glazed porcelain berukuran besar hingga 60x60 cm.|79894
+cat|Jotun Majestic Primer Putih 20 Liter|Cat dasar atau primer untuk mempersiapkan permukaan dinding sebelum pengecatan akhir sehingga membantu menghasilkan lapisan cat yang lebih merata.|1122500
+cat|Mowilex Undercoat Putih 20 Liter|Cat dasar untuk membantu mempersiapkan permukaan sebelum pengecatan akhir serta meningkatkan kualitas hasil pelapisan dinding.|1075500
+cat|Aquaproof Waterproofing Abu Grafit 20 Kg|Cat pelapis anti bocor berwarna abu grafit untuk membantu melindungi permukaan bangunan dari rembesan air dan kebocoran.|1119999
+cat|Jotun Essence Easy Ceiling 18 Liter|Cat khusus plafon berwarna putih untuk menghasilkan tampilan langit-langit ruangan yang bersih dan merata.|1038100
+cat|AM Cat Pelapis Anti Bocor 110 20 Kg|Cat pelapis kedap air berwarna putih untuk membantu melindungi permukaan dinding dan bagian bangunan dari rembesan air.|868600
+cat|No Drop Bitumen Black 20 Kg|Cat pelapis anti bocor berbahan bitumen berwarna hitam untuk perlindungan permukaan terhadap air dan kelembapan.|583000
+cat|Dulux Catylac Putih 1501 25 Kg|Cat tembok interior berwarna putih untuk memberikan hasil pengecatan yang cerah dan merata pada dinding bagian dalam rumah.|727000
+cat|Aquaproof Pro Abu 20 Kg|Cat pelapis anti bocor berwarna abu-abu untuk membantu mencegah rembesan air pada permukaan bangunan.|1585001
+cat|Dulux WallsPro Brilliant White 2.5 Liter|Cat tembok berwarna putih cerah untuk pengecatan dinding rumah dengan hasil akhir yang rapi dan merata.|381318
+cat|Vinilex Pro Interior Putih 20 Kg|Cat tembok interior berbahan emulsi dengan warna putih, daya tutup baik, cepat kering, dan hasil akhir halus.|630770
+keramik|Platinum Granite Sebastian Grey 60x60|Granit lantai warna abu-abu dengan permukaan glossy dan ukuran 60x60 cm untuk memberikan tampilan modern pada ruangan.|115056
+keramik|Grand Master Super White 50x50|Keramik lantai warna putih dengan ukuran 50x50 cm untuk penggunaan pada berbagai area interior rumah.|70928
+keramik|Diamond Stargress New Putih 40x40|Keramik lantai warna putih dengan permukaan mengkilap dan ukuran 40x40 cm untuk ruangan dengan tampilan bersih.|45900
+keramik|Art Keramik Semeru Grey 40x40|Keramik lantai warna abu-abu ukuran 40x40 cm yang cocok untuk area indoor maupun outdoor serta mudah dibersihkan.|55880
+keramik|Grand Master Salman Beige 50x50|Keramik lantai warna beige dengan ukuran 50x50 cm untuk memberikan nuansa hangat pada ruangan.|75680
+keramik|Diamond Turin Grey 50x50|Keramik lantai warna abu-abu ukuran 50x50 cm untuk penggunaan pada berbagai ruangan di dalam hunian.|75680
+keramik|Diamond New Stone Grey 40x40|Keramik lantai dengan motif batu berwarna abu-abu dan ukuran 40x40 cm untuk tampilan ruangan bernuansa alami.|63096
+keramik|Diamond Dallas Black 40x40|Keramik lantai warna hitam ukuran 40x40 cm untuk menciptakan tampilan ruangan yang elegan dan modern.|70312
+keramik|Platinum Ancona Grey 40x40|Keramik lantai warna abu-abu ukuran 40x40 cm untuk pelapis lantai rumah dengan desain sederhana dan modern.|66300
+keramik|Kia Hickory Beige 50x50|Keramik lantai motif kayu berwarna beige ukuran 50x50 cm untuk memberikan kesan alami dan hangat pada ruangan.|95712
+sanitasi|Ceramax Cubic Wastafel FSB7004SJ|Wastafel pedestal berwarna putih dengan desain kubus untuk kebutuhan mencuci tangan dan melengkapi kamar mandi.|2155001
+sanitasi|Tidy Kloset Duduk FSA0089 Washdown|Kloset duduk satu bagian berwarna putih dengan sistem pembilasan washdown untuk kebutuhan toilet rumah.|1147369
+sanitasi|Tidy Kloset Duduk FSA0063 Putih|Kloset duduk dua bagian berwarna putih dengan dimensi 64x37x75 cm untuk penggunaan kamar mandi.|799000
+sanitasi|Amstad Closet Mbidet Loven RI230|Kloset duduk dengan fitur bidet berwarna putih untuk menunjang kebutuhan sanitasi dan kebersihan kamar mandi.|2807000
+sanitasi|Amstad Closet Loven RI305 Mbidet|Kloset duduk dengan fitur bidet berwarna putih yang dirancang untuk melengkapi fasilitas sanitasi kamar mandi.|2807000
+sanitasi|Toto Kloset Duduk CW637J Set Putih|Kloset duduk dua bagian dari Toto yang dilengkapi tangki dan perlengkapan pendukung untuk kebutuhan toilet.|2226300
+sanitasi|Ceramax Shower Room ZGL-602|Shower room berbahan aluminium dengan kaca 6 mm berukuran 90x90x195 cm dan warna rangka hitam.|1949999
+sanitasi|Tidy Shower Room 6008 Fabric Square|Shower room berbentuk persegi untuk membatasi area mandi dan membantu menjaga area kamar mandi tetap terorganisir.|1898999
+sanitasi|Amstad Kloset Duduk CCW05100 Dual Flush|Kloset duduk dua bagian berwarna putih dengan sistem dual flush untuk mendukung penggunaan air yang lebih efisien.|1590000
+sanitasi|Tidy Toilet Duduk Figo 1222A Putih|Kloset duduk dua bagian berwarna putih untuk melengkapi fasilitas toilet pada kamar mandi rumah.|1685000
+elektronik|Panasonic Exhaust Plafon FV-25TGU5|Kipas exhaust plafon berukuran 25 cm berwarna putih untuk membantu mengeluarkan udara dari ruangan.|379300
+elektronik|Supreme Kabel NYM 2x2.5 50 Meter|Kabel listrik tipe NYM dengan dua inti berukuran 2.5 mm dan panjang gulungan 50 meter untuk instalasi listrik.|622200
+elektronik|Durevole Kipas Dinding DFP650-T 26 Inch|Kipas angin dinding berukuran 26 inci untuk membantu sirkulasi udara pada ruangan rumah maupun tempat kerja.|1709100
+elektronik|Edma Kipas Gantung Best B5 54 Inch|Kipas angin gantung berukuran 54 inci yang dilengkapi remote control untuk mengatur penggunaan kipas.|1400000
+elektronik|Supreme Kabel NYM 3x2.5 50 Meter|Kabel listrik tipe NYM dengan tiga inti berukuran 2.5 mm dan panjang gulungan 50 meter untuk instalasi listrik.|808900
+elektronik|Durevole Lampu Panel Frameless 18 Watt|Lampu panel LED berbentuk bulat tanpa bingkai dengan daya 18 watt dan warna cahaya kuning untuk pencahayaan ruangan.|94500
+elektronik|Panasonic Exhaust Plafon FV-20TGU5|Kipas exhaust plafon berukuran 20 cm berwarna putih untuk membantu sirkulasi dan pembuangan udara.|351400
+elektronik|Extrana Kabel NYM 3x2.5 25 Meter|Kabel listrik tipe NYM dengan tiga inti berukuran 2.5 mm dan panjang gulungan 25 meter untuk kebutuhan instalasi.|430000
+elektronik|Eterna Kabel NYM 2x1.5 50 Meter|Kabel listrik tipe NYM dengan dua inti berukuran 1.5 mm dan panjang gulungan 50 meter untuk instalasi listrik.|328000
+elektronik|Panasonic Exhaust Dinding FV-25RUN5|Kipas exhaust dinding berwarna putih untuk membantu membuang udara dari dalam ruangan dan menjaga sirkulasi udara.|495100
